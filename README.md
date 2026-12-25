@@ -14,7 +14,7 @@
 <!--                     TYPEWRITER EFFECT                      -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&multiline=false&repeat=true&width=940&height=60&lines=Aspiring+FAANG+SDE+%E2%80%A2+Full-Stack+Engineer+%F0%9F%9A%80;Autonomous+AI+Agent+Builder+(LangGraph)+%F0%9F%A4%96;Data+%26+Quantitative+Risk+Analyst+%F0%9F%93%8A;Business+Development+%26+Client+Counseling+%F0%9F%92%BC;400%2B+DSA+Problems+Solved+in+Java+%E2%9A%A1;MCA+Scholar+%40+JNU+New+Delhi+%F0%9F%8E%93)](https://vivek-tech-22.netlify.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&multiline=false&repeat=true&width=940&height=60&lines=Full-Stack+Software+Engineer+(FAANG+SDE)+%F0%9F%9A%80;Autonomous+AI+Agent+Builder+(LangGraph)+%F0%9F%A4%96;Data+%26+Quantitative+Risk+Analyst+%F0%9F%93%8A;Business+Development+%26+Client+Counseling+%F0%9F%92%BC;400%2B+DSA+Problems+Solved+in+Java+%E2%9A%A1;MCA+Scholar+%40+JNU+New+Delhi+%F0%9F%8E%93)](https://vivek-tech-22.netlify.app/)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3600&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=false&repeat=true&width=840&height=38&lines=Java+DSA+%C2%B7+MERN+Stack+%C2%B7+FastAPI+%C2%B7+LangGraph+%C2%B7+Docker+%C2%B7+Python+%C2%B7+SQL;Building+Fault-Tolerant+Distributed+Architectures+%26+Agentic+Pipelines)](https://vivek-tech-22.netlify.app/)
 
@@ -98,7 +98,8 @@ I am a **Software Development Engineer & AI Systems Specialist**, currently purs
    Focus: Advanced CS, Statistics, Distributed DB
 
 🧩 Algorithmic Mastery:
-   Problems: 400+ Solved in Java (LeetCode & GFG)
+   Problems: 450+ Overall (350+ LeetCode • GFG, CodeChef)
+   Contest: Global Rank 2,211 / 22,230 (Top 10%) — Biweekly 195
    Topics: DP, Graphs, Trees, Heaps, Binary Search
    Certifications: HackerRank Software Engineer
 
@@ -184,7 +185,7 @@ I am a **Software Development Engineer & AI Systems Specialist**, currently purs
 <td>
 <code>FastAPI</code> <code>Scikit-learn</code> <code>TF-IDF</code> <code>Python</code> <code>React</code> <code>MongoDB</code><br><br>
 <a href="https://research-ai-opal-two.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=vercel&logoColor=07090e"/></a>
-<a href="https://github.com/VivekShukla-2504/ResearchAI"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+<a href="https://github.com/VivekShukla-2504/ResearchAI-"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
 </td>
 </tr>
 
@@ -202,7 +203,7 @@ I am a **Software Development Engineer & AI Systems Specialist**, currently purs
 <td>
 <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB Atlas</code> <code>Leaflet</code> <code>JWT</code><br><br>
 <a href="https://transitops.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=vercel&logoColor=07090e"/></a>
-<a href="https://github.com/VivekShukla-2504/Transit-Deploy"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+<a href="https://github.com/VivekShukla-2504/Transit-Deploy-"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
 </td>
 </tr>
 
@@ -224,21 +225,90 @@ I am a **Software Development Engineer & AI Systems Specialist**, currently purs
 </td>
 </tr>
 
-<!-- 6. CertChain Decentralized Verification -->
+<!-- 6. CertChain 2.0 Decentralized Verification -->
 <tr>
 <td>
-<strong>🔒 CertChain Web3 Verification</strong><br>
+<strong>🔒 CertChain 2.0 Web3 Verification</strong><br>
 <em>Tamper-Proof Academic Credentials</em>
 </td>
 <td>
-• Built a cryptographic certificate verification pipeline anchoring <strong>SHA-256 hashes directly on Ethereum Sepolia</strong>.<br>
-• Enabled instant (&lt;1s), <strong>zero-gas public verification</strong> while cutting on-chain storage costs by 99%.<br>
-• Paired with QR-coded PDF generation and AES-256 encrypted IPFS decentralized backups.
+• Upgraded cryptographic certificate verification anchoring <strong>SHA-256 hashes on Ethereum</strong> with institution approval governance and live RBAC (<code>admin</code>, <code>issuer</code>, <code>reviewer</code>).<br>
+• 10-min signed PDF preview tokens, QR-coded verification, privacy controls &amp; CSV audit export.<br>
+• AES-256-GCM encrypted IPFS backup storage with automatic SHA-256 integrity checks.
 </td>
 <td>
 <code>Solidity</code> <code>Ethereum</code> <code>Ethers.js</code> <code>React</code> <code>Node.js</code> <code>IPFS</code><br><br>
-<a href="https://certchain-puce.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=vercel&logoColor=07090e"/></a>
-<a href="https://github.com/VivekShukla-2504/CERTCHAIN"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+<a href="https://certchain-2-0.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=vercel&logoColor=07090e"/></a>
+<a href="https://github.com/VivekShukla-2504/Certchain-2.0"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 7. NoticeIQ Campus Placement Notice Extractor -->
+<tr>
+<td>
+<strong>📄 NoticeIQ Extractor (v1.1)</strong><br>
+<em>Hybrid AI Document Parser</em>
+</td>
+<td>
+• Converts messy campus placement notices (<code>.txt</code>, <code>.docx</code>, <code>.pdf</code>) into <strong>15-key structured JSON &amp; Excel-ready CSV</strong> with explicit missing-value flags.<br>
+• Combines <strong>Gemini 3.5 Flash-Lite</strong>, Pydantic validation, and deterministic Python grounding rules.<br>
+• Batch upload web UI (Starlette/Uvicorn) backed by a <strong>33-test pytest CI suite</strong>.
+</td>
+<td>
+<code>Python</code> <code>Starlette</code> <code>Gemini API</code> <code>Pydantic</code> <code>Pytest CI</code><br><br>
+<a href="https://synkup-deploy-ai-vivek-shukla.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-00d4ff?style=flat-square&logo=render&logoColor=07090e"/></a>
+<a href="https://github.com/VivekShukla-2504/synkup-deploy-ai-vivek-shukla"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 8. AdPulse Advertising Analytics -->
+<tr>
+<td>
+<strong>📣 AdPulse BI Dashboard</strong><br>
+<em>Advertising &amp; Revenue Intelligence</em>
+</td>
+<td>
+• Interactive 2-page <strong>Microsoft Power BI</strong> dashboard engineered with <strong>Power Query ETL</strong> and custom <strong>DAX</strong> measures.<br>
+• Tracks Total Revenue, Cost, Profit, CTR, CPC, ROAS, and Conversion Rate with dynamic slicers.<br>
+• Enables banner, placement, and campaign ROI optimization across monthly trends.
+</td>
+<td>
+<code>Power BI</code> <code>DAX</code> <code>Power Query</code> <code>ETL</code> <code>KPI Analytics</code><br><br>
+<a href="https://github.com/VivekShukla-2504/AdPulse-Advertising-Analytics"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 9. PyTest API Automation Framework -->
+<tr>
+<td>
+<strong>🧪 PyTest API Automation</strong><br>
+<em>Modular SDET / QA Framework</em>
+</td>
+<td>
+• Layered REST API automation wrapping <code>requests.Session</code> pooling with masked logging and leak-free auth fixtures.<br>
+• Enforces <strong>JSON Schema Draft 7</strong> contract caching, data-driven parametrization, and SLA latency checks.<br>
+• Parallel runs via <code>pytest-xdist</code> with archived <code>pytest-html</code> reports in GitHub Actions CI.
+</td>
+<td>
+<code>Python</code> <code>Pytest</code> <code>Requests</code> <code>JSON Schema</code> <code>GitHub Actions</code><br><br>
+<a href="https://github.com/VivekShukla-2504/Pytest-API-Automation"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
+</td>
+</tr>
+
+<!-- 10. WaterGuard IoT Leakage SCADA -->
+<tr>
+<td>
+<strong>💧 WaterGuard IoT SCADA</strong><br>
+<em>Embedded Water Leakage Monitor</em>
+</td>
+<td>
+• Arduino UNO (<code>ATmega328P</code>) + LM393 sensor firmware with non-blocking <code>millis()</code> timing, 50ms debounce &amp; <code>PROGMEM</code> NDJSON telemetry.<br>
+• Node.js <code>serialport</code> → WebSocket bridge streaming live data to a zero-dependency SCADA dashboard.<br>
+• Features Canvas 2D oscilloscope, inline SVG digital twin &amp; Web Audio API emergency siren.
+</td>
+<td>
+<code>Embedded C++</code> <code>Arduino UNO</code> <code>PlatformIO</code> <code>Node.js</code> <code>WebSockets</code><br><br>
+<a href="https://github.com/VivekShukla-2504/Water-Leakage-Detection-System"><img src="https://img.shields.io/badge/Code-0d1117?style=flat-square&logo=github&logoColor=00d4ff"/></a>
 </td>
 </tr>
 
@@ -261,7 +331,7 @@ I am a **Software Development Engineer & AI Systems Specialist**, currently purs
 |:---|:---|:---|:---:|
 | 💬 **Streamify** | High-concurrency real-time communication platform with instant typing indicators, emoji reactions, peer-to-peer WebRTC video calling, dynamic screen sharing, and theme synchronization. | `React` `Node.js` `Express` `Socket.io` `WebRTC` `Tailwind` | [![View Code](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=00d4ff)](https://github.com/VivekShukla-2504/Streamify) |
 | 📊 **AI Invoice SaaS Platform** | Multi-tenant billing and invoice lifecycle management platform featuring secure JWT authentication, client tracking, dynamic invoice generation, and financial accounting reports. | `React` `Node.js` `Express` `MongoDB` `Stripe` `JWT` | [![View Code](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=00d4ff)](https://github.com/VivekShukla-2504/AI-Invoice-SaaS-Platform) |
-| 🚛 **TransitOps Fleet** | Logistics and fleet tracking platform coordinating vehicles, drivers, duty rosters, and routes across 4 user roles with Leaflet maps. | `React` `Node.js` `Express` `MongoDB Atlas` `Leaflet` | [![View Code](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=00d4ff)](https://github.com/VivekShukla-2504/Transit-Deploy) |
+| 🚛 **TransitOps Fleet** | Logistics and fleet tracking platform coordinating vehicles, drivers, duty rosters, and routes across 4 user roles with Leaflet maps. | `React` `Node.js` `Express` `MongoDB Atlas` `Leaflet` | [![View Code](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=00d4ff)](https://github.com/VivekShukla-2504/Transit-Deploy-) |
 
 <br>
 
@@ -372,14 +442,6 @@ Data Analytics: Python Pandas • NumPy • Actuarial Loss Ratios • Claim Freq
 </td>
 <td width="50%" align="center" valign="middle">
 <img width="100%" src="https://streak-stats.demolab.com?user=VivekShukla-2504&theme=tokyonight&hide_border=true&background=07090e&stroke=00d4ff&ring=00d4ff&fire=8b5cf6&currStreakNum=ffffff&sideNums=94a3b8&currStreakLabel=00d4ff&sideLabels=00d4ff&dates=94a3b8&cache_seconds=86400"/>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
-<a href="https://leetcode.com/u/Vivek_Shukla_25/"><img width="100%" src="https://leetcard.jacoblin.cool/Vivek_Shukla_25?theme=dark&font=JetBrains%20Mono" alt="Vivek Shukla LeetCode Card"/></a>
-</td>
-<td width="50%" align="center" valign="middle">
-<img width="100%" src="assets/skills-chart.svg" alt="Skill Proficiency Chart"/>
 </td>
 </tr>
 </table>
